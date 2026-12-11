@@ -20,4 +20,4 @@ StUF BAG-GBA is een op StUF-BG gebaseerde berichtenstandaard voor de binnengemee
 
 ## Discussieplatform
 
-Hier kunt u terecht voor de [nieuwste discussies m.b.t. de BAG-GBA koppelvlakken](https://github.com/VNG-Realisatie/StUF-Standaarden/labels/Koppelvlak%20-%20BAG-GBA).
+Hier kunt u terecht voor de [discussies m.b.t. de BAG-GBA koppelvlakken](https://github.com/VNG-Realisatie/StUF-Standaarden/labels/Koppelvlak%20-%20BAG-GBA).
